@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>loudition</title>
+  <meta name="description" content="Mostre o produto à câmera.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-estado="inicio">
+  <header class="topo">loudition</header>
+
+  <main>
+    <div class="visor">
+      <h1 id="titulo">Mostre o produto à câmera.</h1>
+      <video id="video" playsinline muted hidden></video>
+      <img id="foto" alt="Foto do produto" hidden>
+    </div>
+
+    <p id="aviso" class="aviso" role="status"></p>
+
+    <div class="acoes">
+      <button id="acao" type="button">Abrir câmera</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
