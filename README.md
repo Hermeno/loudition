@@ -44,6 +44,14 @@ python3 -m http.server 8791 -d public
 
 Abrir http://localhost:8791. A câmera só funciona em `localhost` ou em HTTPS.
 
+Para testar, com o Chrome e o Node instalados:
+
+```
+sh teste/correr.sh
+```
+
+O teste abre a página num Chrome sem janela, com uma câmera falsa, e confere cada estado. Com um endereço à frente, testa o site no ar.
+
 ## No ar
 
 Site estático na Render, pasta `public`, sem build: https://loudition.onrender.com
