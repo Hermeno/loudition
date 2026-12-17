@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>loudition</title>
-  <meta name="description" content="Mostre o produto à câmera.">
+  <meta name="description" content="Mostre o produto à câmera e ele fica pronto para vender.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-estado="inicio">
@@ -14,16 +14,26 @@
     <div class="visor">
       <h1 id="titulo">Mostre o produto à câmera.</h1>
       <video id="video" playsinline muted hidden></video>
+      <div id="guia" class="guia" hidden></div>
       <img id="foto" alt="Foto do produto" hidden>
     </div>
+
+    <section id="anuncio" class="anuncio" aria-live="polite" hidden>
+      <h2 id="nome"></h2>
+      <p id="descricao"></p>
+    </section>
 
     <p id="aviso" class="aviso" role="status"></p>
 
     <div class="acoes">
       <button id="acao" type="button">Abrir câmera</button>
+      <div id="secundarias" class="secundarias" hidden>
+        <button id="copiar" type="button" class="texto">Copiar anúncio</button>
+        <button id="outra" type="button" class="texto">Tirar outra</button>
+      </div>
     </div>
   </main>
 
-  <script src="app.js"></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
